@@ -1,5 +1,6 @@
 Gridlock Hackathon 2.0 — Traffic Demand Prediction
-Team  : Paneer Package
+Team  : brahmos
+Members: Ujjwal Narayan, Anshu tiwari, Thota Ashwith
 ========================================================
 
 

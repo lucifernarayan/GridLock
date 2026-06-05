@@ -1,6 +1,6 @@
 =======================================================
 Gridlock Hackathon 2.0 — Training Pipeline
-Team: Paneer Package | Author: Shaurya Jain
+Team: brahmos | Members: Ujjwal Narayan, Anshu tiwari, Thota Ashwith
 =======================================================
 
 [1/4] Loading prepared training data...
